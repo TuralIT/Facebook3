@@ -1,0 +1,129 @@
+#FacebookImage {
+    width: 321px;
+    height: 106px;
+    margin-left: -28px;
+    margin-bottom: -40px;
+}
+
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#LoginForm {
+    text-align: center;
+    margin: auto;
+    width: 360px;
+}
+form {
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#_Login, #_Password {
+    width: 300px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#_LoginButton {
+    background-color: #1877f2;
+    color: white;
+    border: 2px solid #1877f2;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 300px;
+    font-weight: bold;
+}
+
+#line {
+    width: 320px;
+    border: 1px solid #ddd;
+}
+
+#_ForgotP_ {
+    color: #1877f2;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#_ForgotP_:hover {
+    text-decoration: underline;
+}
+
+#_NewAccount_ {
+    background-color: #42b72a;
+    color: white;
+    border: 2px solid #42b72a;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 200px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#_CreateAPage_ {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 12px;
+    display: inline;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#MainDiv {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    max-width: 1000px;
+    margin: auto;
+}
+ 
+#_UnderWords_ {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+#FacebookInfo {
+    font-size: 24px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #777;
+    background-color: #fff;
+    width: 1500px;
+    display: inline-block;
+}
+
+.footer-link {
+    margin: auto;
+    color: #777;
+    text-decoration: none;
+}
+
+.tural {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
